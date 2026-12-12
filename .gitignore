@@ -1,0 +1,19 @@
+# VMware virtual machine files
+*.vmdk
+*.vmx
+*.vmsd
+*.vmsn
+*.vmem
+*.nvram
+
+# Credentials and secrets
+.env
+*.pem
+*.key
+credentials.txt
+passwords.txt
+
+# Temporary files
+*.tmp
+*.bak
+~$*.docx
